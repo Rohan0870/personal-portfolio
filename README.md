@@ -46,7 +46,7 @@ Initial layout testing was performed at:
 - Simple layout for easy navigation.
 
 ## Live Website
-Coming Soon
+https://rohan0870.github.io/personal-portfolio/
 
 ## Internship
 Fullstack Web Development Internship
